@@ -1,0 +1,37 @@
+package com.cop;
+
+import java.util.*;
+public class stack {
+
+
+public static void main(String[] args) {
+// TODO Auto-generated method stub
+ Stack ‹Integer> stack = new Stack <>();
+Scanner sC = new Scanner (System.in);
+boolean run = true;
+
+while (true)
+System.out-println(" enter number:*);
+int num = sc.nextInt)3
+
+stack. push(num); {
+System.out.println(stack);
+
+
+if (num ==999 | num > 999) {
+System.out.println("you entered invalid number:");
+stack. pop (): 
+int sum=0;
+
+
+for(int input: stack) 
+i sum += input;
+}
+double average = stack.isEmpty() ? 0: (double) sum / stack, size();
+System.out println("numbers in Stack:" + stack);
+System.out println ("Average:" + average);
+} 
+  }
+     }  
+}
+}

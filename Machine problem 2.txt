@@ -1,0 +1,35 @@
+package com.cop;
+import java.util. Scanner;
+
+public class queue {
+LinkedList ‹ Integer> queue - new LinkedList <>();
+Scanner sc = new Scanner (System.in);
+boolean run = true;
+
+
+while (true) {
+System.out printin(" enter number :");
+Integer num = sc.nextInt);
+
+if (num==999 11 num> 999) {
+break;
+}
+queue. add (num) ;
+}
+int search = queue. element (;
+System.out.println"Enter a number to searched:" +search);
+System.out.printin("The position of " + FindIndex)
+
+if(queue.isEmpty && search == queue.element()) {
+System.out-println("Search Element:" + search);
+
+int sum = 0;
+for (Integer element: queue) {
+sum+= element;
+double average = queue. isEmpty() ₽ 0: (double) sum / queue.size();
+System. out. println("The posistion of:" + search + "is" + findIndex);
+
+}
+}
+   }
+}
